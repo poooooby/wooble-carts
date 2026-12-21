@@ -1,0 +1,55 @@
+{
+  "_about": "The one file to edit. tools/build.py turns it into carts/<id>/cart.json (one per game and screen setup), pinning every mod to its newest release. See README.md.",
+  "version": "1.0.0",
+  "author": "Wooble",
+  "repo": "poooooby/wooble-carts",
+  "engine": ">=0.4.18 <1.0.0",
+  "seal": "open",
+  "mods": {
+    "wilds_of_hoenn": { "repo": "poooooby/wilds-of-hoenn", "name": "Vivid Worlds" },
+    "vivid_worlds_og": { "repo": "poooooby/vivid-worlds-og", "name": "Vivid Worlds: OG" },
+    "national_dex_gen3": { "repo": "poooooby/national_dex_gen3", "name": "WoobleDex" },
+    "modern_spawns": { "repo": "poooooby/g1r_modern_spawns", "name": "WoobleSpawns" },
+    "woob_os": { "repo": "poooooby/woob_os", "name": "WoobOS" },
+    "kanto_gear": { "repo": "AverageConsumer/kanto-gear", "name": "Kanto Gear", "credit": "AverageConsumer" },
+    "play_nav": { "repo": "poooooby/PlayNav", "name": "NaviPlay" },
+    "gen3-hd-sprites": { "repo": "poooooby/gen3-hd-sprites", "name": "WoobleView" },
+    "g9-battle-sprites-gen3": { "repo": "poooooby/g9-battle-sprites-gen3", "name": "WoobleSpritePack" },
+    "max_raids": { "repo": "poooooby/max-raids", "name": "Galar Rising" },
+    "cleaner_mod_options": { "repo": "poooooby/cleaner-mod-options", "name": "Cleaner Mod Options" }
+  },
+  "_load_order": "Mods load in this order (lower in the list = later). Each cart keeps only the ones it carries.",
+  "load_order": [
+    "wilds_of_hoenn",
+    "vivid_worlds_og",
+    "national_dex_gen3",
+    "modern_spawns",
+    "woob_os",
+    "kanto_gear",
+    "play_nav",
+    "gen3-hd-sprites",
+    "g9-battle-sprites-gen3",
+    "max_raids",
+    "cleaner_mod_options"
+  ],
+  "sets": {
+    "gen1": ["vivid_worlds_og", "national_dex_gen3", "g9-battle-sprites-gen3", "modern_spawns", "gen3-hd-sprites", "woob_os", "cleaner_mod_options"],
+    "gen2": ["vivid_worlds_og", "national_dex_gen3", "g9-battle-sprites-gen3", "modern_spawns", "gen3-hd-sprites", "woob_os", "cleaner_mod_options"],
+    "gen3": ["wilds_of_hoenn", "national_dex_gen3", "g9-battle-sprites-gen3", "modern_spawns", "gen3-hd-sprites", "woob_os", "max_raids", "cleaner_mod_options"],
+    "ds": ["kanto_gear", "play_nav"]
+  },
+  "games": [
+    { "base": "red", "name": "Red", "gen": 1, "shell": "#c8322c" },
+    { "base": "blue", "name": "Blue", "gen": 1, "shell": "#2f5fc8" },
+    { "base": "yellow", "name": "Yellow", "gen": 1, "shell": "#f2c230" },
+    { "base": "gold", "name": "Gold", "gen": 2, "shell": "#c9a23a" },
+    { "base": "silver", "name": "Silver", "gen": 2, "shell": "#aab3c4" },
+    { "base": "crystal", "name": "Crystal", "gen": 2, "shell": "#7fd0e8" },
+    { "base": "firered", "name": "FireRed", "gen": 3, "shell": "#e8552e" },
+    { "base": "leafgreen", "name": "LeafGreen", "gen": 3, "shell": "#4fb85a" },
+    { "base": "ruby", "name": "Ruby", "gen": 3, "shell": "#c81e4e" },
+    { "base": "sapphire", "name": "Sapphire", "gen": 3, "shell": "#2a55c4" },
+    { "base": "emerald", "name": "Emerald", "gen": 3, "shell": "#25a86e" }
+  ],
+  "ds": { "id_suffix": "_ds", "title_suffix": " (DS)", "finish": "holo" }
+}

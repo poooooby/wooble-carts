@@ -1,0 +1,88 @@
+# Keeps the carts on every mod's newest release and publishes them.
+#   - every night: repin; if any mod has a new release, bump the patch version and release
+#   - on a push to main (carts.json, labels, tools): the same, so a new label or mod list ships
+#   - by hand: Actions > Carts > Run workflow
+# One release holds all 22 .g1rcart files, carts-index.json (the rows for a mod index) and
+# sha256sums.txt. Nothing is released when the carts match the last release's tag.
+name: Carts
+
+on:
+  push:
+    branches: [main]
+    paths: ["carts.json", "labels/**", "tools/**", ".github/workflows/carts.yml"]
+  schedule:
+    - cron: "23 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: carts
+  cancel-in-progress: false
+
+env:
+  CARTKIT_REPO: bryanthaboi/gen1recomp
+  CARTKIT_REF: dev
+
+jobs:
+  carts:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch cartkit
+        run: |
+          curl -fsSL --retry 3 -o "$RUNNER_TEMP/cartkit.py" \
+            "https://raw.githubusercontent.com/${CARTKIT_REPO}/${CARTKIT_REF}/tools/cartkit.py"
+          python3 "$RUNNER_TEMP/cartkit.py" selftest --quiet
+
+      - name: Pin every mod to its newest release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 tools/build.py pin
+
+      - name: Write the carts
+        run: python3 tools/build.py write
+
+      - name: New version when the carts changed since the last release
+        run: |
+          V=$(python3 tools/build.py version)
+          if git rev-parse -q --verify "refs/tags/v$V" >/dev/null \
+             && [ -n "$(git status --porcelain -- carts pins.json)$(git diff --name-only "v$V" HEAD -- carts)" ]; then
+            python3 tools/build.py bump
+            python3 tools/build.py write
+          fi
+
+      - name: Commit
+        run: |
+          git add -A carts pins.json carts.json
+          if ! git diff --cached --quiet; then
+            git -c user.name="github-actions[bot]" \
+                -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+                commit -m "Carts $(python3 tools/build.py version)"
+            git push
+          fi
+
+      - name: Release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          V=$(python3 tools/build.py version)
+          if gh release view "v$V" >/dev/null 2>&1; then
+            echo "v$V is already released"
+            exit 0
+          fi
+          python3 tools/build.py pack --cartkit "$RUNNER_TEMP/cartkit.py" --online
+          python3 tools/build.py notes > "$RUNNER_TEMP/notes.md"
+          gh release create "v$V" dist/* --target "$(git rev-parse HEAD)" \
+            --title "Wooble's carts $V" --notes-file "$RUNNER_TEMP/notes.md"
