@@ -1,6 +1,6 @@
 {
   "_about": "The one file to edit. tools/build.py turns it into carts/<id>/cart.json (one per game and screen setup), pinning every mod to its newest release. See README.md.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "Wooble",
   "repo": "poooooby/wooble-carts",
   "engine": ">=0.4.18 <1.0.0",
