@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "wooble_firered_ds",
   "title": "Wooble's FireRed (DS)",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "author": "Wooble",
   "repo": "poooooby/wooble-carts",
   "summary": "FireRed: all 1025 Pokémon, living worlds, Galar Rising raids, WoobOS, plus Kanto Gear's second screen and NaviPlay.",
@@ -24,15 +24,15 @@
       "id": "national_dex_gen3",
       "source": "github",
       "repo": "poooooby/national_dex_gen3",
-      "version": "1.26.1",
-      "sha256": "13e787737190444e1b12da4bb46c755cb7ee45b8ea9436a0bdd8fe640f54b343"
+      "version": "1.27.1",
+      "sha256": "2c9d1ca46b6193dbef88e88dd225adcd50e5f799bcaa9cf7c9def4fb03d5d1d9"
     },
     {
       "id": "modern_spawns",
       "source": "github",
       "repo": "poooooby/g1r_modern_spawns",
-      "version": "0.23.0",
-      "sha256": "4f6d8e76ad49c078daa270423f025509d9967e00689d980026edb355aa4609f9"
+      "version": "0.24.0",
+      "sha256": "1a5bbfb4240759f2736ad83913ee40c2cd857a6332ab93b41a845c80f5d319bf"
     },
     {
       "id": "woob_os",

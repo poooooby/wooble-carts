@@ -13,15 +13,15 @@
   },
   "national_dex_gen3": {
     "repo": "poooooby/national_dex_gen3",
-    "version": "1.26.1",
-    "sha256": "13e787737190444e1b12da4bb46c755cb7ee45b8ea9436a0bdd8fe640f54b343",
-    "asset": "national_dex_gen3-1.26.1.zip"
+    "version": "1.27.1",
+    "sha256": "2c9d1ca46b6193dbef88e88dd225adcd50e5f799bcaa9cf7c9def4fb03d5d1d9",
+    "asset": "national_dex_gen3-1.27.1.zip"
   },
   "modern_spawns": {
     "repo": "poooooby/g1r_modern_spawns",
-    "version": "0.23.0",
-    "sha256": "4f6d8e76ad49c078daa270423f025509d9967e00689d980026edb355aa4609f9",
-    "asset": "modern_spawns-0.23.0.zip"
+    "version": "0.24.0",
+    "sha256": "1a5bbfb4240759f2736ad83913ee40c2cd857a6332ab93b41a845c80f5d319bf",
+    "asset": "modern_spawns-0.24.0.zip"
   },
   "woob_os": {
     "repo": "poooooby/woob_os",
