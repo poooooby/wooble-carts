@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "wooble_ruby",
   "title": "Wooble's Ruby",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "author": "Wooble",
   "repo": "poooooby/wooble-carts",
   "summary": "Ruby: all 1025 Pokémon, living worlds, Galar Rising raids, WoobOS and more. Add your own mods too.",
@@ -16,15 +16,15 @@
       "id": "wilds_of_hoenn",
       "source": "github",
       "repo": "poooooby/wilds-of-hoenn",
-      "version": "2.4.0",
-      "sha256": "141a6adaa0a594da56b56930aa745dc8d8d4f2e8a648bdf8b77c28ee96dd812b"
+      "version": "2.4.1",
+      "sha256": "bf305dc29f6e2a6fae223aee66e733419fbdc75ce254f3b7c61f89f055e70427"
     },
     {
       "id": "national_dex_gen3",
       "source": "github",
       "repo": "poooooby/national_dex_gen3",
-      "version": "1.27.1",
-      "sha256": "2c9d1ca46b6193dbef88e88dd225adcd50e5f799bcaa9cf7c9def4fb03d5d1d9"
+      "version": "1.27.2",
+      "sha256": "d7f4b326795b6e46c43635a3ddf0b84d7f74b4c7707f5f4063274f0fe72fd980"
     },
     {
       "id": "modern_spawns",
@@ -44,8 +44,8 @@
       "id": "gen3-hd-sprites",
       "source": "github",
       "repo": "poooooby/gen3-hd-sprites",
-      "version": "0.19.2",
-      "sha256": "315bdff3ef40e46dbd701d50faeb1dcddfe905528272f22582fba5c85093984f"
+      "version": "0.20.1",
+      "sha256": "0162a19dea58b27ae114d4ee5a001c19bacb857f5167ce9397e337702693c661"
     },
     {
       "id": "g9-battle-sprites-gen3",
@@ -58,8 +58,8 @@
       "id": "max_raids",
       "source": "github",
       "repo": "poooooby/max-raids",
-      "version": "1.2.5",
-      "sha256": "1a0ddbc0d018120aa336d9461f0d7ad17638926658aacba2255c836cd1b0f547"
+      "version": "1.3.1",
+      "sha256": "f573cf60a1d7cbe5fa969969039417ff6389ad2424e3227637a0fc1818ca0482"
     },
     {
       "id": "cleaner_mod_options",

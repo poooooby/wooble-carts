@@ -1,9 +1,9 @@
 {
   "wilds_of_hoenn": {
     "repo": "poooooby/wilds-of-hoenn",
-    "version": "2.4.0",
-    "sha256": "141a6adaa0a594da56b56930aa745dc8d8d4f2e8a648bdf8b77c28ee96dd812b",
-    "asset": "vivid-worlds-v2.4.0.zip"
+    "version": "2.4.1",
+    "sha256": "bf305dc29f6e2a6fae223aee66e733419fbdc75ce254f3b7c61f89f055e70427",
+    "asset": "vivid-worlds-v2.4.1.zip"
   },
   "vivid_worlds_og": {
     "repo": "poooooby/vivid-worlds-og",
@@ -13,9 +13,9 @@
   },
   "national_dex_gen3": {
     "repo": "poooooby/national_dex_gen3",
-    "version": "1.27.1",
-    "sha256": "2c9d1ca46b6193dbef88e88dd225adcd50e5f799bcaa9cf7c9def4fb03d5d1d9",
-    "asset": "national_dex_gen3-1.27.1.zip"
+    "version": "1.27.2",
+    "sha256": "d7f4b326795b6e46c43635a3ddf0b84d7f74b4c7707f5f4063274f0fe72fd980",
+    "asset": "national_dex_gen3-1.27.2.zip"
   },
   "modern_spawns": {
     "repo": "poooooby/g1r_modern_spawns",
@@ -31,9 +31,9 @@
   },
   "kanto_gear": {
     "repo": "AverageConsumer/kanto-gear",
-    "version": "4.6.5",
-    "sha256": "5fe8e3b4ba0ba9dd4738baa3cb49d952074733576e6f5809957213bad0cd83fc",
-    "asset": "kanto_gear-4.6.5.zip"
+    "version": "4.7.0",
+    "sha256": "b29b3c9e1588c470621f1bc49ffa5cb5be01bab96d66359c61bc76b4a17550a9",
+    "asset": "kanto_gear-4.7.0.zip"
   },
   "play_nav": {
     "repo": "poooooby/PlayNav",
@@ -43,9 +43,9 @@
   },
   "gen3-hd-sprites": {
     "repo": "poooooby/gen3-hd-sprites",
-    "version": "0.19.2",
-    "sha256": "315bdff3ef40e46dbd701d50faeb1dcddfe905528272f22582fba5c85093984f",
-    "asset": "gen3-hd-sprites-0.19.2.zip"
+    "version": "0.20.1",
+    "sha256": "0162a19dea58b27ae114d4ee5a001c19bacb857f5167ce9397e337702693c661",
+    "asset": "gen3-hd-sprites-0.20.1.zip"
   },
   "g9-battle-sprites-gen3": {
     "repo": "poooooby/g9-battle-sprites-gen3",
@@ -55,9 +55,9 @@
   },
   "max_raids": {
     "repo": "poooooby/max-raids",
-    "version": "1.2.5",
-    "sha256": "1a0ddbc0d018120aa336d9461f0d7ad17638926658aacba2255c836cd1b0f547",
-    "asset": "max_raids-1.2.5.zip"
+    "version": "1.3.1",
+    "sha256": "f573cf60a1d7cbe5fa969969039417ff6389ad2424e3227637a0fc1818ca0482",
+    "asset": "max_raids-1.3.1.zip"
   },
   "cleaner_mod_options": {
     "repo": "poooooby/cleaner-mod-options",

@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "wooble_crystal_ds",
   "title": "Wooble's Crystal (DS)",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "author": "Wooble",
   "repo": "poooooby/wooble-carts",
   "summary": "Crystal: all 1025 Pokémon, living worlds, WoobOS, plus Kanto Gear's second screen and NaviPlay. Add your own mods too.",
@@ -24,8 +24,8 @@
       "id": "national_dex_gen3",
       "source": "github",
       "repo": "poooooby/national_dex_gen3",
-      "version": "1.27.1",
-      "sha256": "2c9d1ca46b6193dbef88e88dd225adcd50e5f799bcaa9cf7c9def4fb03d5d1d9"
+      "version": "1.27.2",
+      "sha256": "d7f4b326795b6e46c43635a3ddf0b84d7f74b4c7707f5f4063274f0fe72fd980"
     },
     {
       "id": "modern_spawns",
@@ -45,8 +45,8 @@
       "id": "kanto_gear",
       "source": "github",
       "repo": "AverageConsumer/kanto-gear",
-      "version": "4.6.5",
-      "sha256": "5fe8e3b4ba0ba9dd4738baa3cb49d952074733576e6f5809957213bad0cd83fc"
+      "version": "4.7.0",
+      "sha256": "b29b3c9e1588c470621f1bc49ffa5cb5be01bab96d66359c61bc76b4a17550a9"
     },
     {
       "id": "play_nav",
@@ -59,8 +59,8 @@
       "id": "gen3-hd-sprites",
       "source": "github",
       "repo": "poooooby/gen3-hd-sprites",
-      "version": "0.19.2",
-      "sha256": "315bdff3ef40e46dbd701d50faeb1dcddfe905528272f22582fba5c85093984f"
+      "version": "0.20.1",
+      "sha256": "0162a19dea58b27ae114d4ee5a001c19bacb857f5167ce9397e337702693c661"
     },
     {
       "id": "g9-battle-sprites-gen3",
