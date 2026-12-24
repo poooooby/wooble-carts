@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "wooble_firered_ds",
   "title": "Wooble's FireRed (DS)",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "author": "Wooble",
   "repo": "poooooby/wooble-carts",
   "summary": "FireRed: all 1025 Pokémon, living worlds, Galar Rising raids, WoobOS, plus Kanto Gear's second screen and NaviPlay.",
@@ -17,8 +17,8 @@
       "id": "wilds_of_hoenn",
       "source": "github",
       "repo": "poooooby/wilds-of-hoenn",
-      "version": "2.4.1",
-      "sha256": "bf305dc29f6e2a6fae223aee66e733419fbdc75ce254f3b7c61f89f055e70427"
+      "version": "2.4.4",
+      "sha256": "1cf08d70fa9c597ff10c979fbd1341eb8adc118aa368e7cb63188609370d8414"
     },
     {
       "id": "national_dex_gen3",
@@ -38,15 +38,15 @@
       "id": "woob_os",
       "source": "github",
       "repo": "poooooby/woob_os",
-      "version": "1.1.2",
-      "sha256": "13371c904fe1741682e75bc1a307458b081ec4e9236369c429ce97363943e807"
+      "version": "1.3.0",
+      "sha256": "909032abffd6b4abdd7638d53aae243dea10179cc77cdb4698b53ebe2291c20d"
     },
     {
       "id": "kanto_gear",
       "source": "github",
       "repo": "AverageConsumer/kanto-gear",
-      "version": "4.7.0",
-      "sha256": "b29b3c9e1588c470621f1bc49ffa5cb5be01bab96d66359c61bc76b4a17550a9"
+      "version": "5.0.0",
+      "sha256": "c57df83b4b889e5b40e82bd193c8444426cb50eecc23ce18c77ab35ac4d3669b"
     },
     {
       "id": "play_nav",
@@ -59,15 +59,15 @@
       "id": "gen3-hd-sprites",
       "source": "github",
       "repo": "poooooby/gen3-hd-sprites",
-      "version": "0.20.1",
-      "sha256": "0162a19dea58b27ae114d4ee5a001c19bacb857f5167ce9397e337702693c661"
+      "version": "0.20.3",
+      "sha256": "d4195bb898ad3cc5dc59e75971e52927a3571c7a080dea78d97dbed7ebccb7fa"
     },
     {
       "id": "g9-battle-sprites-gen3",
       "source": "github",
       "repo": "poooooby/g9-battle-sprites-gen3",
-      "version": "1.13.0",
-      "sha256": "787f5531eb593c0a5fb47c49ddf709332030267a140edcc04deceb54e8a93d60"
+      "version": "1.13.1",
+      "sha256": "5e6663ea173fc848bf93665bd0ee926935e5e21af528cc44f195634ad70d03f9"
     },
     {
       "id": "max_raids",
