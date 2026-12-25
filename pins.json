@@ -49,9 +49,9 @@
   },
   "g9-battle-sprites-gen3": {
     "repo": "poooooby/g9-battle-sprites-gen3",
-    "version": "1.13.1",
-    "sha256": "5e6663ea173fc848bf93665bd0ee926935e5e21af528cc44f195634ad70d03f9",
-    "asset": "g9-battle-sprites-gen3-1.13.1.zip"
+    "version": "1.13.2",
+    "sha256": "ce6042c17bd34d697dfeb22628b87e3bda4843b0cfb1677ca4acc517c5a7706e",
+    "asset": "g9-battle-sprites-gen3-1.13.2.zip"
   },
   "max_raids": {
     "repo": "poooooby/max-raids",

@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "wooble_firered",
   "title": "Wooble's FireRed",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "author": "Wooble",
   "repo": "poooooby/wooble-carts",
   "summary": "FireRed: all 1025 Pokémon, living worlds, Galar Rising raids, WoobOS and more. Add your own mods too.",
@@ -51,8 +51,8 @@
       "id": "g9-battle-sprites-gen3",
       "source": "github",
       "repo": "poooooby/g9-battle-sprites-gen3",
-      "version": "1.13.1",
-      "sha256": "5e6663ea173fc848bf93665bd0ee926935e5e21af528cc44f195634ad70d03f9"
+      "version": "1.13.2",
+      "sha256": "ce6042c17bd34d697dfeb22628b87e3bda4843b0cfb1677ca4acc517c5a7706e"
     },
     {
       "id": "max_raids",
