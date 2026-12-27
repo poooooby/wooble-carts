@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "wooble_gold",
   "title": "Wooble's Gold",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "author": "Wooble",
   "repo": "poooooby/wooble-carts",
   "summary": "Gold: all 1025 Pokémon, living worlds, WoobOS and more. Add your own mods too.",
@@ -37,8 +37,8 @@
       "id": "woob_os",
       "source": "github",
       "repo": "poooooby/woob_os",
-      "version": "1.3.0",
-      "sha256": "909032abffd6b4abdd7638d53aae243dea10179cc77cdb4698b53ebe2291c20d"
+      "version": "1.4.0",
+      "sha256": "b0cf077865269574106f7313dedcdecaf9ebb741d00f46ee74945a01cd062124"
     },
     {
       "id": "gen3-hd-sprites",
