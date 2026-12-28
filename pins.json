@@ -7,15 +7,15 @@
   },
   "vivid_worlds_og": {
     "repo": "poooooby/vivid-worlds-og",
-    "version": "1.3.3",
-    "sha256": "b2f50f0369dca3ae9a66c7edf5c96c102ae15d6f8bd3d07407f052a116123994",
-    "asset": "vivid-worlds-og-v1.3.3.zip"
+    "version": "1.3.5",
+    "sha256": "d09de43ce597adafb5f61b6ac3604025d6b8cc66c865a5911145b162aa255e4c",
+    "asset": "vivid-worlds-og-v1.3.5.zip"
   },
   "national_dex_gen3": {
     "repo": "poooooby/national_dex_gen3",
-    "version": "1.27.2",
-    "sha256": "d7f4b326795b6e46c43635a3ddf0b84d7f74b4c7707f5f4063274f0fe72fd980",
-    "asset": "national_dex_gen3-1.27.2.zip"
+    "version": "1.27.3",
+    "sha256": "0546b996ae11c0083c3a448ab01e422ef1c6ed1f5195f40887d1ec6e25d00e8b",
+    "asset": "national_dex_gen3-1.27.3.zip"
   },
   "modern_spawns": {
     "repo": "poooooby/g1r_modern_spawns",
@@ -25,9 +25,9 @@
   },
   "woob_os": {
     "repo": "poooooby/woob_os",
-    "version": "1.4.0",
-    "sha256": "b0cf077865269574106f7313dedcdecaf9ebb741d00f46ee74945a01cd062124",
-    "asset": "woob_os-1.4.0.zip"
+    "version": "1.5.3",
+    "sha256": "2f27de4d7871aa1251541240475baa76f00df32a92aad17d5372a472dfceaee1",
+    "asset": "woob_os-1.5.3.zip"
   },
   "kanto_gear": {
     "repo": "AverageConsumer/kanto-gear",
@@ -49,9 +49,9 @@
   },
   "g9-battle-sprites-gen3": {
     "repo": "poooooby/g9-battle-sprites-gen3",
-    "version": "1.13.2",
-    "sha256": "ce6042c17bd34d697dfeb22628b87e3bda4843b0cfb1677ca4acc517c5a7706e",
-    "asset": "g9-battle-sprites-gen3-1.13.2.zip"
+    "version": "1.13.3",
+    "sha256": "25ddf5c58e00bc8972d1ebc58670edee2f7bbe5c1653730ca1d1b9186353ae7c",
+    "asset": "g9-battle-sprites-gen3-1.13.3.zip"
   },
   "max_raids": {
     "repo": "poooooby/max-raids",

@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "wooble_firered_ds",
   "title": "Wooble's FireRed (DS)",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "author": "Wooble",
   "repo": "poooooby/wooble-carts",
   "summary": "FireRed: all 1025 Pokémon, living worlds, Galar Rising raids, WoobOS, plus Kanto Gear's second screen and NaviPlay.",
@@ -24,8 +24,8 @@
       "id": "national_dex_gen3",
       "source": "github",
       "repo": "poooooby/national_dex_gen3",
-      "version": "1.27.2",
-      "sha256": "d7f4b326795b6e46c43635a3ddf0b84d7f74b4c7707f5f4063274f0fe72fd980"
+      "version": "1.27.3",
+      "sha256": "0546b996ae11c0083c3a448ab01e422ef1c6ed1f5195f40887d1ec6e25d00e8b"
     },
     {
       "id": "modern_spawns",
@@ -38,8 +38,8 @@
       "id": "woob_os",
       "source": "github",
       "repo": "poooooby/woob_os",
-      "version": "1.4.0",
-      "sha256": "b0cf077865269574106f7313dedcdecaf9ebb741d00f46ee74945a01cd062124"
+      "version": "1.5.3",
+      "sha256": "2f27de4d7871aa1251541240475baa76f00df32a92aad17d5372a472dfceaee1"
     },
     {
       "id": "kanto_gear",
@@ -66,8 +66,8 @@
       "id": "g9-battle-sprites-gen3",
       "source": "github",
       "repo": "poooooby/g9-battle-sprites-gen3",
-      "version": "1.13.2",
-      "sha256": "ce6042c17bd34d697dfeb22628b87e3bda4843b0cfb1677ca4acc517c5a7706e"
+      "version": "1.13.3",
+      "sha256": "25ddf5c58e00bc8972d1ebc58670edee2f7bbe5c1653730ca1d1b9186353ae7c"
     },
     {
       "id": "max_raids",
