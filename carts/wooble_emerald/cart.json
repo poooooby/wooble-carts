@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "wooble_emerald",
   "title": "Wooble's Emerald",
-  "version": "1.0.7",
+  "version": "1.0.8",
   "author": "Wooble",
   "repo": "poooooby/wooble-carts",
   "summary": "Emerald: all 1025 Pokémon, living worlds, Galar Rising raids, WoobOS and more. Add your own mods too.",
@@ -16,36 +16,36 @@
       "id": "wilds_of_hoenn",
       "source": "github",
       "repo": "poooooby/wilds-of-hoenn",
-      "version": "2.4.4",
-      "sha256": "1cf08d70fa9c597ff10c979fbd1341eb8adc118aa368e7cb63188609370d8414"
+      "version": "2.4.5",
+      "sha256": "03758bc6cff2c73bde450d9a562cbbd901955a06bb7af94f1bb375958db599ce"
     },
     {
       "id": "national_dex_gen3",
       "source": "github",
       "repo": "poooooby/national_dex_gen3",
-      "version": "1.27.3",
-      "sha256": "0546b996ae11c0083c3a448ab01e422ef1c6ed1f5195f40887d1ec6e25d00e8b"
+      "version": "1.27.4",
+      "sha256": "a12b0db16a1463816292f12bc111b48a11fe160fd7ef56ae98eb4f5a45c79235"
     },
     {
       "id": "modern_spawns",
       "source": "github",
       "repo": "poooooby/g1r_modern_spawns",
-      "version": "0.24.0",
-      "sha256": "1a5bbfb4240759f2736ad83913ee40c2cd857a6332ab93b41a845c80f5d319bf"
+      "version": "0.26.1",
+      "sha256": "fd93648bbc2894581f6900b30fda12cd6a9e581a2733a0775279c0ea6bc6fa9a"
     },
     {
       "id": "woob_os",
       "source": "github",
       "repo": "poooooby/woob_os",
-      "version": "1.5.3",
-      "sha256": "2f27de4d7871aa1251541240475baa76f00df32a92aad17d5372a472dfceaee1"
+      "version": "1.5.5",
+      "sha256": "aaa3ad3c34277ebf4f695605c0d703dd2833f84235f6fcfebc1c395ccaeba3e6"
     },
     {
       "id": "gen3-hd-sprites",
       "source": "github",
       "repo": "poooooby/gen3-hd-sprites",
-      "version": "0.20.3",
-      "sha256": "d4195bb898ad3cc5dc59e75971e52927a3571c7a080dea78d97dbed7ebccb7fa"
+      "version": "0.21.0",
+      "sha256": "30e58dd0eaa46a7f7cbac96e12238a02e14685d1cc3825774adb1979b39a4bfd"
     },
     {
       "id": "g9-battle-sprites-gen3",
