@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "wooble_blue",
   "title": "Wooble's Blue",
-  "version": "1.0.8",
+  "version": "1.0.9",
   "author": "Wooble",
   "repo": "poooooby/wooble-carts",
   "summary": "Blue: all 1025 Pokémon, living worlds, WoobOS and more. Add your own mods too.",
@@ -23,22 +23,22 @@
       "id": "national_dex_gen3",
       "source": "github",
       "repo": "poooooby/national_dex_gen3",
-      "version": "1.27.4",
-      "sha256": "a12b0db16a1463816292f12bc111b48a11fe160fd7ef56ae98eb4f5a45c79235"
+      "version": "1.27.7",
+      "sha256": "ff56c5b07a7dcceae5998d93b1baa05ee1a36e23c8c09ab6d9699f922a947f60"
     },
     {
       "id": "modern_spawns",
       "source": "github",
       "repo": "poooooby/g1r_modern_spawns",
-      "version": "0.26.1",
-      "sha256": "fd93648bbc2894581f6900b30fda12cd6a9e581a2733a0775279c0ea6bc6fa9a"
+      "version": "0.27.0",
+      "sha256": "cff7b65fba250adee1b3c67439ebdad26be2e87c2b7b066bd20f5cc8346efb51"
     },
     {
       "id": "woob_os",
       "source": "github",
       "repo": "poooooby/woob_os",
-      "version": "1.5.5",
-      "sha256": "aaa3ad3c34277ebf4f695605c0d703dd2833f84235f6fcfebc1c395ccaeba3e6"
+      "version": "1.5.6",
+      "sha256": "c8a1f2a821c3f697b107e1ae271f893d8c066cb5ef041a29974122213ebd0d14"
     },
     {
       "id": "gen3-hd-sprites",
@@ -51,8 +51,8 @@
       "id": "g9-battle-sprites-gen3",
       "source": "github",
       "repo": "poooooby/g9-battle-sprites-gen3",
-      "version": "1.13.3",
-      "sha256": "25ddf5c58e00bc8972d1ebc58670edee2f7bbe5c1653730ca1d1b9186353ae7c"
+      "version": "1.13.4",
+      "sha256": "a64ba452236f8bfc129221bd50285764ad34f21ad8d83e81f3543bd43ca21bce"
     },
     {
       "id": "cleaner_mod_options",
