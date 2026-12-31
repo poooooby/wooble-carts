@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "wooble_emerald_ds",
   "title": "Wooble's Emerald (DS)",
-  "version": "1.0.9",
+  "version": "1.0.10",
   "author": "Wooble",
   "repo": "poooooby/wooble-carts",
   "summary": "Emerald: all 1025 Pokémon, living worlds, Galar Rising raids, WoobOS, plus Kanto Gear's second screen and NaviPlay.",
@@ -66,8 +66,8 @@
       "id": "g9-battle-sprites-gen3",
       "source": "github",
       "repo": "poooooby/g9-battle-sprites-gen3",
-      "version": "1.13.4",
-      "sha256": "a64ba452236f8bfc129221bd50285764ad34f21ad8d83e81f3543bd43ca21bce"
+      "version": "1.13.5",
+      "sha256": "757f168e93ec19155e064943335f6d778f50d6cf42457931f90e871687e01f99"
     },
     {
       "id": "max_raids",
