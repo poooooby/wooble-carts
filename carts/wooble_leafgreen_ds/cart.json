@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "wooble_leafgreen_ds",
   "title": "Wooble's LeafGreen (DS)",
-  "version": "1.0.11",
+  "version": "1.0.12",
   "author": "Wooble",
   "repo": "poooooby/wooble-carts",
   "summary": "LeafGreen: all 1025 Pokémon, living worlds, Galar Rising raids, WoobOS, plus Kanto Gear's second screen and NaviPlay.",
@@ -24,8 +24,8 @@
       "id": "national_dex_gen3",
       "source": "github",
       "repo": "poooooby/national_dex_gen3",
-      "version": "2.0.0",
-      "sha256": "49b2ec386155b4a5ebf313070ec96387cc35a08d2614a918c4869b931ea43df7"
+      "version": "2.0.1",
+      "sha256": "9550aaeb776dfe068fed165bd96847c390f94e53aad4e1836a905e1ea665980c"
     },
     {
       "id": "modern_spawns",
@@ -38,8 +38,8 @@
       "id": "woob_os",
       "source": "github",
       "repo": "poooooby/woob_os",
-      "version": "2.0.0",
-      "sha256": "c789f9f4fbd79e27c4bfae51a277b99b70670f8ad2632305c8c00adb8affb1d4"
+      "version": "2.0.3",
+      "sha256": "7dc1fb94f7463efeba41497a139e840490dc1d75f67f8ee042bbd96c9841d639"
     },
     {
       "id": "kanto_gear",
@@ -59,8 +59,8 @@
       "id": "gen3-hd-sprites",
       "source": "github",
       "repo": "poooooby/gen3-hd-sprites",
-      "version": "1.0.0",
-      "sha256": "37792799d81b53c5adbbc4308ca5ceb3794bd6f9bab00946d4c75b4a70bbc9b9"
+      "version": "1.0.1",
+      "sha256": "246d56a0698cba003cd3c8e1cfa829bc83aa3fbf1bb4fac51857c0a719d53362"
     },
     {
       "id": "g9-battle-sprites-gen3",

@@ -13,9 +13,9 @@
   },
   "national_dex_gen3": {
     "repo": "poooooby/national_dex_gen3",
-    "version": "2.0.0",
-    "sha256": "49b2ec386155b4a5ebf313070ec96387cc35a08d2614a918c4869b931ea43df7",
-    "asset": "national_dex_gen3-2.0.0.zip"
+    "version": "2.0.1",
+    "sha256": "9550aaeb776dfe068fed165bd96847c390f94e53aad4e1836a905e1ea665980c",
+    "asset": "national_dex_gen3-2.0.1.zip"
   },
   "modern_spawns": {
     "repo": "poooooby/g1r_modern_spawns",
@@ -25,9 +25,9 @@
   },
   "woob_os": {
     "repo": "poooooby/woob_os",
-    "version": "2.0.0",
-    "sha256": "c789f9f4fbd79e27c4bfae51a277b99b70670f8ad2632305c8c00adb8affb1d4",
-    "asset": "woob_os-2.0.0.zip"
+    "version": "2.0.3",
+    "sha256": "7dc1fb94f7463efeba41497a139e840490dc1d75f67f8ee042bbd96c9841d639",
+    "asset": "woob_os-2.0.3.zip"
   },
   "kanto_gear": {
     "repo": "AverageConsumer/kanto-gear",
@@ -43,9 +43,9 @@
   },
   "gen3-hd-sprites": {
     "repo": "poooooby/gen3-hd-sprites",
-    "version": "1.0.0",
-    "sha256": "37792799d81b53c5adbbc4308ca5ceb3794bd6f9bab00946d4c75b4a70bbc9b9",
-    "asset": "gen3-hd-sprites-1.0.0.zip"
+    "version": "1.0.1",
+    "sha256": "246d56a0698cba003cd3c8e1cfa829bc83aa3fbf1bb4fac51857c0a719d53362",
+    "asset": "gen3-hd-sprites-1.0.1.zip"
   },
   "g9-battle-sprites-gen3": {
     "repo": "poooooby/g9-battle-sprites-gen3",
