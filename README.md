@@ -65,7 +65,7 @@ For two screens: a dual-screen handheld, or a second window. Everything above, p
 
 ## 💾 Installation
 
-1. Use [Gen1Recomp](https://github.com/bryanthaboi/gen1recomp) **0.4.18 or newer** with your own game imported.
+1. Use [Gen1Recomp](https://github.com/bryanthaboi/gen1recomp) **0.4.31 or newer** with your own game imported.
 2. Download the `.g1rcart` for your game from [Releases](https://github.com/poooooby/wooble-carts/releases/latest),
    or find it under **Carts** in the [Wooble Mod Index](https://github.com/poooooby/wooble-mod-index).
 3. Drag it onto the Gen1Recomp launcher.

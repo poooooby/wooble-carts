@@ -3,7 +3,7 @@
   "version": "1.0.10",
   "author": "Wooble",
   "repo": "poooooby/wooble-carts",
-  "engine": ">=0.4.18 <1.0.0",
+  "engine": ">=0.4.31 <1.0.0",
   "seal": "open",
   "mods": {
     "wilds_of_hoenn": { "repo": "poooooby/wilds-of-hoenn", "name": "Vivid Worlds" },
