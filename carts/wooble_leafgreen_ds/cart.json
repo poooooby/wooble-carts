@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "wooble_leafgreen_ds",
   "title": "Wooble's LeafGreen (DS)",
-  "version": "1.0.10",
+  "version": "1.0.11",
   "author": "Wooble",
   "repo": "poooooby/wooble-carts",
   "summary": "LeafGreen: all 1025 Pokémon, living worlds, Galar Rising raids, WoobOS, plus Kanto Gear's second screen and NaviPlay.",
@@ -10,43 +10,43 @@
   "finish": "holo",
   "label": "label.png",
   "base": "leafgreen",
-  "engine": ">=0.4.18 <1.0.0",
+  "engine": ">=0.4.31 <1.0.0",
   "seal": "open",
   "mods": [
     {
       "id": "wilds_of_hoenn",
       "source": "github",
       "repo": "poooooby/wilds-of-hoenn",
-      "version": "2.4.7",
-      "sha256": "f689990b5843fffce0326e733383734da0bacc2517d484944a1a0207d0d9b4d5"
+      "version": "2.5.0",
+      "sha256": "77885df22ddd68e95194afcb714f3b96647cb6e28d82da4c5b7d109013fd4e1f"
     },
     {
       "id": "national_dex_gen3",
       "source": "github",
       "repo": "poooooby/national_dex_gen3",
-      "version": "1.27.7",
-      "sha256": "ff56c5b07a7dcceae5998d93b1baa05ee1a36e23c8c09ab6d9699f922a947f60"
+      "version": "2.0.0",
+      "sha256": "49b2ec386155b4a5ebf313070ec96387cc35a08d2614a918c4869b931ea43df7"
     },
     {
       "id": "modern_spawns",
       "source": "github",
       "repo": "poooooby/g1r_modern_spawns",
-      "version": "0.27.0",
-      "sha256": "cff7b65fba250adee1b3c67439ebdad26be2e87c2b7b066bd20f5cc8346efb51"
+      "version": "1.0.0",
+      "sha256": "403ca3b9876f5d1ade5acb1369821db1fc2845c5e2eefa2e46872da2477fab20"
     },
     {
       "id": "woob_os",
       "source": "github",
       "repo": "poooooby/woob_os",
-      "version": "1.5.6",
-      "sha256": "c8a1f2a821c3f697b107e1ae271f893d8c066cb5ef041a29974122213ebd0d14"
+      "version": "2.0.0",
+      "sha256": "c789f9f4fbd79e27c4bfae51a277b99b70670f8ad2632305c8c00adb8affb1d4"
     },
     {
       "id": "kanto_gear",
       "source": "github",
       "repo": "AverageConsumer/kanto-gear",
-      "version": "5.0.1",
-      "sha256": "0365ecf4006ba4be29f55f276ed0871b16ec56ec619900701e41ba78e9e45fd3"
+      "version": "5.1.1",
+      "sha256": "3f05ffb776f778b8da6468b88346c73250a6f1e2ab2146148faffbf3103151e6"
     },
     {
       "id": "play_nav",
@@ -59,22 +59,22 @@
       "id": "gen3-hd-sprites",
       "source": "github",
       "repo": "poooooby/gen3-hd-sprites",
-      "version": "0.21.0",
-      "sha256": "30e58dd0eaa46a7f7cbac96e12238a02e14685d1cc3825774adb1979b39a4bfd"
+      "version": "1.0.0",
+      "sha256": "37792799d81b53c5adbbc4308ca5ceb3794bd6f9bab00946d4c75b4a70bbc9b9"
     },
     {
       "id": "g9-battle-sprites-gen3",
       "source": "github",
       "repo": "poooooby/g9-battle-sprites-gen3",
-      "version": "1.13.5",
-      "sha256": "757f168e93ec19155e064943335f6d778f50d6cf42457931f90e871687e01f99"
+      "version": "1.14.0",
+      "sha256": "881411fd2c8bb40273c06762cffdb832a10f5ffff63c251d5b623f58a4090405"
     },
     {
       "id": "max_raids",
       "source": "github",
       "repo": "poooooby/max-raids",
-      "version": "1.3.2",
-      "sha256": "b1be753410da8e3ac0e9ef8f952ff43b0520f7bbd0b65a1a0fba667e46698a7a"
+      "version": "2.0.0",
+      "sha256": "ea351ad09c77ea5fa2fe38d75c9e03ffc2fdf007dc4758a2325c0badb2df35fd"
     },
     {
       "id": "cleaner_mod_options",
