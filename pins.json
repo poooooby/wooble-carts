@@ -1,39 +1,39 @@
 {
   "wilds_of_hoenn": {
     "repo": "poooooby/wilds-of-hoenn",
-    "version": "2.5.0",
-    "sha256": "77885df22ddd68e95194afcb714f3b96647cb6e28d82da4c5b7d109013fd4e1f",
-    "asset": "vivid-worlds-v2.5.0.zip"
+    "version": "2.6.0",
+    "sha256": "7c88f17285f5f8d7da085e68a2dc107513a5ca02de6846eb7ce7a184505e16b8",
+    "asset": "vivid-worlds-v2.6.0.zip"
   },
   "vivid_worlds_og": {
     "repo": "poooooby/vivid-worlds-og",
-    "version": "1.3.5",
-    "sha256": "d09de43ce597adafb5f61b6ac3604025d6b8cc66c865a5911145b162aa255e4c",
-    "asset": "vivid-worlds-og-v1.3.5.zip"
+    "version": "1.3.6",
+    "sha256": "088f0043fcef0b4917d50719d8f989d4030c0077478517428ca7132e56fa75d2",
+    "asset": "vivid-worlds-og-v1.3.6.zip"
   },
   "national_dex_gen3": {
     "repo": "poooooby/national_dex_gen3",
-    "version": "2.0.1",
-    "sha256": "9550aaeb776dfe068fed165bd96847c390f94e53aad4e1836a905e1ea665980c",
-    "asset": "national_dex_gen3-2.0.1.zip"
+    "version": "2.1.2",
+    "sha256": "0461d580f8c9d38ef09be7a040a52e4d4d7284f12e5df397b5510a7813aa5c09",
+    "asset": "national_dex_gen3-2.1.2.zip"
   },
   "modern_spawns": {
     "repo": "poooooby/g1r_modern_spawns",
-    "version": "1.0.0",
-    "sha256": "403ca3b9876f5d1ade5acb1369821db1fc2845c5e2eefa2e46872da2477fab20",
-    "asset": "modern_spawns-1.0.0.zip"
+    "version": "1.1.0",
+    "sha256": "7190cbd028218fcaf9d969d0d1f355ca6fa94c423da7c4d3bc7ab8c5a56041e0",
+    "asset": "modern_spawns-1.1.0.zip"
   },
   "woob_os": {
     "repo": "poooooby/woob_os",
-    "version": "2.0.3",
-    "sha256": "7dc1fb94f7463efeba41497a139e840490dc1d75f67f8ee042bbd96c9841d639",
-    "asset": "woob_os-2.0.3.zip"
+    "version": "2.0.4",
+    "sha256": "a7174bf6b459c3a09d4994b3ac3d1acc8599b88b3ddcd0dd53ef613e63383c54",
+    "asset": "woob_os-2.0.4.zip"
   },
   "kanto_gear": {
     "repo": "AverageConsumer/kanto-gear",
-    "version": "5.1.1",
-    "sha256": "3f05ffb776f778b8da6468b88346c73250a6f1e2ab2146148faffbf3103151e6",
-    "asset": "kanto_gear-5.1.1.zip"
+    "version": "5.2.0",
+    "sha256": "bd41fe1c9647e3de56ecbb232110c795d8c85f6578c6c1e0464e2df82bfa94a1",
+    "asset": "kanto_gear-5.2.0.zip"
   },
   "play_nav": {
     "repo": "poooooby/PlayNav",
